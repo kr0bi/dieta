@@ -1,0 +1,114 @@
+.shop {
+  padding-bottom: 10vh;
+}
+.shop-head {
+  position: sticky;
+  top: var(--top);
+  background: var(--bg);
+  padding: 20px 2px 16px;
+  z-index: 1;
+}
+.shop-head h1 {
+  font-size: 1.7rem;
+}
+.shop-head p {
+  color: var(--muted);
+  margin: 5px 0;
+}
+.progress-label {
+  font-size: 0.92rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+}
+.shop progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  border-radius: 99px;
+  background: #dce7df;
+  border: none;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #dce7df;
+}
+progress::-webkit-progress-value {
+  background: var(--green);
+}
+progress::-moz-progress-bar {
+  background: var(--green);
+}
+.departments {
+  display: grid;
+  gap: 18px;
+}
+.departments h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 16px;
+  background: var(--soft);
+  color: var(--green);
+}
+.departments h2 small {
+  font:
+    600 0.88rem "DM Sans Variable",
+    sans-serif;
+  letter-spacing: normal;
+}
+.departments label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 0;
+  margin: 0 16px;
+  cursor: pointer;
+  min-height: 56px;
+  font-weight: 500;
+}
+.departments li + li label {
+  border-top: 1px solid var(--line);
+}
+.departments strong {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+.departments strong small {
+  display: block;
+  text-align: right;
+  color: var(--muted);
+}
+.departments input {
+  accent-color: var(--green);
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  cursor: pointer;
+  flex: none;
+}
+.departments input:checked ~ * {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+@media (min-width: 940px) {
+  .shop-head {
+    top: calc(var(--top) + 22px);
+    padding-top: 0;
+  }
+  .shop-head h1 {
+    font-size: 2.2rem;
+  }
+  .shop-head p {
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+  }
+  .departments h2 {
+    padding: 20px 24px;
+  }
+  .departments label {
+    margin: 0 24px;
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "dieta",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "deploy": "npm run check && npm test && npm run build && gh-pages -d dist --nojekyll",
+    "e2e": "playwright test"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@astrojs/preact": "^6.1.7",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "astro": "^7.5.5",
+    "lucide-preact": "^1.97.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "tsx": "^4.23.18",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
+  }
+}

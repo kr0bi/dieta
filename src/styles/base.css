@@ -1,10 +1,4 @@
 :root {
-  --bg: #f6f7f3;
-  --ink: #172f29;
-  --muted: #546962;
-  --line: #e2e8e2;
-  --green: #10624e;
-  --soft: #e5f3e9;
   --display: "Bricolage Grotesque Variable", sans-serif;
   --top: 64px;
   --side: 14px;
@@ -51,7 +45,7 @@ button:active {
   opacity: 0.78;
 }
 :focus-visible {
-  outline: 3px solid #d57922;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 svg {
@@ -88,7 +82,7 @@ h2 {
 }
 .toolbar {
   height: var(--top);
-  justify-content: space-between;
+  gap: 6px;
 }
 .toolbar a {
   text-decoration: none;
@@ -103,8 +97,9 @@ h2 {
   height: auto;
 }
 .toolbar nav {
+  margin-left: auto;
   gap: 2px;
-  background: #e8ede7;
+  background: var(--track);
   padding: 4px;
   border-radius: 14px;
 }
@@ -116,19 +111,34 @@ h2 {
   font-size: 0.86rem;
   font-weight: 650;
   color: var(--muted);
-  padding: 0 11px;
+  padding: 0 9px;
 }
 .toolbar nav svg {
+  display: none;
   width: 17px;
   height: 17px;
 }
 .toolbar nav [aria-current] {
-  background: white;
+  background: var(--surface);
   color: var(--green);
   box-shadow: 0 1px 4px #1c36221a;
 }
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  color: var(--green);
+  border-radius: 50%;
+}
+@media (hover: hover) {
+  .theme-toggle:hover {
+    background: var(--soft);
+  }
+}
 .panel {
-  background: white;
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 18px;
   overflow: hidden;
@@ -151,10 +161,12 @@ h2 {
     width: 23px;
   }
   .toolbar nav a {
-    padding: 0 8px;
+    padding: 0 6px;
   }
+}
+@media (min-width: 420px) {
   .toolbar nav svg {
-    display: none;
+    display: block;
   }
 }
 @media (min-width: 650px) {
@@ -175,6 +187,9 @@ h2 {
   }
   .brand img {
     width: 34px;
+  }
+  .toolbar {
+    gap: 12px;
   }
   .toolbar nav a {
     padding: 0 20px;

@@ -6,6 +6,8 @@ Sito statico in italiano, con una pagina Astro e un componente interattivo Preac
 
 Il menu di partenza è pubblico. Le scelte e le spunte restano sul browser in uso per la settimana in corso, da lunedì a domenica.
 
+Il tema segue le impostazioni del dispositivo finché non scegli giorno o notte con il pulsante in alto. La preferenza resta salvata nel browser anche quando cambia la settimana.
+
 ## Dati e calcoli
 
 - `src/data/plan.ts` contiene le porzioni e gli apporti assegnati per ciascuna giornata. Tocca **Totale del piano** per confrontarli con la somma stimata degli alimenti visualizzati.

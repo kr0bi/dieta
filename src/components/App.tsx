@@ -5,6 +5,7 @@ import { calendar, weekMenu } from "../domain/week";
 import { applyChoices, type Choices } from "../domain/choices";
 import Day from "./Day";
 import Shop from "./Shop";
+import ThemeToggle from "./ThemeToggle";
 
 interface Preferences {
   week: string;
@@ -97,6 +98,7 @@ function Planner({ week, clock }: { week: string; clock: ReturnType<typeof calen
               Spesa
             </a>
           </nav>
+          <ThemeToggle />
         </div>
       </header>
       {shopping ? (

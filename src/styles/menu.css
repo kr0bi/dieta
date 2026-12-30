@@ -62,10 +62,10 @@
   font-size: 1.03rem;
 }
 .days button[aria-current]:not([aria-pressed="true"]) {
-  background: #dcece1;
+  background: var(--soft);
 }
 .days button[aria-pressed="true"] {
-  color: white;
+  color: var(--on-green);
   background: var(--green);
 }
 .days button[aria-pressed="true"] span {
@@ -82,8 +82,6 @@
   display: grid;
   grid-template-columns: auto 1fr;
   align-items: center;
-}
-.summary {
   position: relative;
 }
 .info::after {
@@ -173,15 +171,15 @@
   font-weight: 700;
 }
 .meal.current header {
-  color: #0a5742;
+  color: var(--green);
   background: var(--soft);
-  border-color: #d3e8d9;
+  border-color: var(--line);
 }
 .now {
   font-size: 0.73rem;
   font-weight: 700;
   background: var(--green);
-  color: white;
+  color: var(--on-green);
   padding: 3px 8px;
   border-radius: 7px;
 }
@@ -262,7 +260,7 @@
 }
 .swap svg {
   box-sizing: content-box;
-  background: #eff5f0;
+  background: var(--soft);
   padding: 8px;
   border-radius: 50%;
 }
@@ -290,7 +288,7 @@ dialog {
   border: 0;
   max-width: 100%;
   padding: 0;
-  background: white;
+  background: var(--surface);
   max-height: 88dvh;
   overscroll-behavior: contain;
   color: inherit;
@@ -298,7 +296,7 @@ dialog {
   border-radius: 22px 22px 0 0;
 }
 dialog::backdrop {
-  background: #0b241e70;
+  background: var(--overlay);
 }
 .sheet {
   padding: 0 20px max(env(safe-area-inset-bottom), 24px);
@@ -307,7 +305,7 @@ dialog::backdrop {
   padding: 9px 0;
   position: sticky;
   top: 0;
-  background: white;
+  background: var(--surface);
 }
 .sheet header h2 {
   font-size: 1.4rem;
@@ -356,10 +354,10 @@ dialog::backdrop {
   .option:hover,
   .days button[aria-pressed="false"]:hover,
   .shortcuts button:hover {
-    background: #e2eee5;
+    background: var(--hover);
   }
   .option:hover {
-    box-shadow: 0 0 0 5px #e2eee5;
+    box-shadow: 0 0 0 5px var(--hover);
   }
 }
 @media (max-width: 360px) {
@@ -514,7 +512,7 @@ dialog::backdrop {
     color: var(--muted);
   }
   .shortcuts [aria-current] {
-    background: #e0ede4;
+    background: var(--soft);
     color: var(--green);
     font-weight: 700;
   }
